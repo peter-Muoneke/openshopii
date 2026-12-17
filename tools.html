@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tools - SafeBiz Foundation</title>
+    <link rel="stylesheet" href="tools.css">
+    <link rel="stylesheet" href="nav.css">
+</head>
+
+<body>
+    <nav class="topnav">
+        <div class="nav-top">
+            <b>SafeBiz Foundation</b>
+            <button type="button" class="menu-btn" onclick="toggleMenu()" aria-expanded="false" aria-controls="navLinks">☰</button>
+        </div>
+        <div id="navLinks" class="nav-links">
+            <a href="index.html" onclick="toggleMenu()">Home</a>
+            <a href="about.html" onclick="toggleMenu()">About Us</a>
+            <a href="services.html" onclick="toggleMenu()">Services</a>
+            <a href="tools.html" onclick="toggleMenu()">Tools</a>
+            <a href="report.html" onclick="toggleMenu()">Report Scam</a>
+            <a href="contact.html" onclick="toggleMenu()">Contact</a>
+            <button onclick="togglePidgin()" style="padding:8px 12px;font-size:13px;background:#FFC107;color:#000;border:none;border-radius:6px;cursor:pointer;margin:8px">Pidgin / English</button>
+        </div>
+    </nav>
+    <header>
+        <h1>Scam Checker Tool</h1>
+        <p>Paste a message and let us check if it looks suspicious.</p>
+    </header>
+    <div class="container">
+        <h2>How The Scam Checker Works</h2>
+        <p>Scammers use the same tricks again and again. They promise you free money, they rush you to act fast, and they ask you to send money to claim something. Our Scam Checker looks for these common signs in any message you paste. It does not need your
+            personal information, it just reads the message and tells you if it looks risky or safe. It is like having a friend who has seen many scams before, checking the message for you.</p>
+        <p>To use it, copy any suspicious message you received on WhatsApp, Instagram, Telegram, or SMS, and paste it in the box below. Click CHECK NOW and you will get an instant result. If it says HIGH RISK, do not send money, do not click any link, and
+            report the sender on our Report page. If it says SAFE, still be careful and verify with a trusted person before you send money.</p>
+
+        <h2>Paste Suspicious Message Here</h2>
+        <label for="msg" class="sr-only">Suspicious message</label>
+        <textarea id="msg" placeholder="Example: Congratulations you won $5000, send ₦2000 to claim..."></textarea>
+        <button type="button" onclick="check()">CHECK NOW</button>
+        <div id="result"></div>
+
+        <h2>5 Signs Of A Scam</h2>
+        <p><b>1. Too Good To Be True:</b> If someone promises to double your money in one day, it is a scam. Real business takes time. <b>2. Urgency:</b> Scammers say "act now or you will lose it" to stop you from thinking. <b>3. Asking For Money First:</b>            Real jobs and real prizes never ask you to pay to claim them.</p>
+        <p><b>4. Stranger Contact:</b> If a stranger messages you about investment, be careful. <b>5. No Real Address:</b> Fake platforms have no office, no real name, and no CAC registration. Always ask for proof before you trust.</p>
+
+        <a href="index.html" class="btn">← Back to Home</a>
+    </div>
+    <script src="nav.js"></script>
+    <script src="tools.js"></script>
+    <footer>© 2026 SafeBiz Foundation</footer>
+</body>
+
+</html>

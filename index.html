@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SafeBiz Foundation - We Help You, Not Just Talk</title>
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="nav.css">
+</head>
+<body>
+
+<nav class="topnav">
+<div class="nav-top">
+<b>SafeBiz Foundation</b>
+<button type="button" class="menu-btn" onclick="toggleMenu()" aria-expanded="false" aria-controls="navLinks">☰</button>
+</div>
+<div id="navLinks" class="nav-links">
+<a href="index.html" onclick="toggleMenu()">Home</a>
+<a href="about.html" onclick="toggleMenu()">About Us</a>
+<a href="services.html" onclick="toggleMenu()">Services</a>
+<a href="tools.html" onclick="toggleMenu()">Tools</a>
+<a href="report.html" onclick="toggleMenu()">Report Scam</a>
+<a href="contact.html" onclick="toggleMenu()">Contact</a>
+<button onclick="togglePidgin()" style="padding:8px 12px;font-size:13px;background:#FFC107;color:#000;border:none;border-radius:6px;cursor:pointer;margin:8px">Pidgin / English</button>
+</div>
+</nav>
+<div class="hero">
+<h1 id="heroTitle">At SafeBiz, we do everything we can to keep you and your business safe from cyberattacks and bullying.</h1>
+<p id="heroText">We do not just talk about business. We protect you from scams, we help you start a business, and we organize physical lectures for empowerment.</p>
+<button id="heroBtn" onclick="showScamChecker()">Check If It Is a Scam Now To Be Safe</button>
+</div>
+
+<div class="container">
+
+<div class="box">
+<h2>What We Do In Our Organization</h2>
+<div class="grid">
+<div>
+<img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800">
+<h3>1. How To Grow Your Business</h3>
+<p>We visit markets and schools to talk to people about business. We explain how to start with little money and grow it. We use real examples, like how market women save money daily.</p>
+</div>
+<div>
+<img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800">
+<h3>2. How To Protect Your Business From Scammers</h3>
+<p>Many people lose money because they click fake links. We show them examples like "You have won a prize". We tell them never to share their OTP or bank code.</p>
+</div>
+<div>
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800">
+<h3>3. We Visit Schools And Communities</h3>
+<p>Our team visits schools and communities every month to talk to students and youths. We talk about why they should learn a skill and start something.</p>
+</div>
+<div>
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800">
+<h3>4. We Help And Empower The Youth</h3>
+<p>We help youths and less privileged people discover what they are good at, like tailoring, hairdressing, phone repair, or selling.</p>
+</div>
+</div>
+</div>
+
+<div id="tools" class="box">
+<h2>Tools That You Can Use To Check For Scams</h2>
+<h3>1. Use This To Check If The Message Is A Scam</h3>
+<p>Many people in Nigeria lose money because of fake SMS like "Your BVN is blocked" or "You have won 500k". If you click on it, your money will be stolen.</p>
+<button onclick="showScamChecker()">Check Message Now</button>
+<div id="scamBox" style="display:none;margin-top:15px">
+<p>Paste message here:</p>
+<textarea id="scamMsg" placeholder="Paste SMS here e.g. You have won 500k, click link"></textarea>
+<button onclick="checkScam()">Check</button>
+<p id="scamResult"></p>
+</div>
+</div>
+
+<div class="box" id="reportScamBox">
+<h2>2. Report A Scammer - Warn Others</h2>
+<p>If one number has scammed you, do not keep it to yourself. If you keep it, it can scam your neighbour tomorrow. Report it here and let other people in your community see it.</p>
+<input type="text" id="scamNumber" placeholder="Scammer Phone Number">
+<input type="text" id="scamWhat" placeholder="What has he/she done to you? e.g. Fake job">
+<button onclick="reportScam()">Report This Number</button>
+<p id="reportResult"></p>
+<div id="scamList"></div>
+</div>
+
+<div class="box">
+<h2>3. Apply For Startup Help</h2>
+<p>Many youths do not have work or money to start a business. We help them find what to do and give them small startup capital to start.</p>
+<input type="text" id="youthName" placeholder="Your Full Name">
+<input type="text" id="youthSkill" placeholder="What skill do you have? e.g. Tailoring">
+<input type="text" id="youthNeed" placeholder="How much do you need? e.g. 50000">
+<button onclick="applyHelp()">Apply For Help</button>
+<p id="applyResult"></p>
+</div>
+
+<div class="box">
+<h2>Live Scam Alerts In Nigeria <span class="badge">UPDATED TODAY</span></h2>
+<div class="alert"><b>Fake BVN Alert:</b> "Your BVN is blocked. Click link to reactivate" - This is a scam. Banks never ask you to click a link.</div>
+<div class="alert"><b>Fake Job Alert:</b> "You got a job. Pay 20,000 for training" - Do not pay. Real jobs do not ask for payment.</div>
+<div class="alert"><b>Fake Giveaway Alert:</b> "You won 500k from a celebrity" - Do not send any code or money.</div>
+<p>Have you seen a new scam? Report it now and help protect others.</p>
+<button class="red" onclick="goToReportScam()">Report A New Scam Now</button>
+</div>
+
+<div id="stories" class="box">
+<h2>Success Stories - People We Helped</h2>
+<div class="success"><b>Mary - Abuja Market</b><br>"SafeBiz taught me to separate my business money. Now my business is growing and I save daily."</div>
+<div class="success"><b>Emeka - Phone Repair</b><br>"I got startup help and training. I now repair phones and train two other boys."</div>
+<div class="success"><b>Aisha - Tailoring</b><br>"I almost clicked a fake link. SafeBiz showed me it was a scam and saved my money."</div>
+</div>
+
+<div class="box">
+<h2>Join Us - Volunteer Or Support SafeBiz</h2>
+<div class="grid">
+<div>
+<h3>Volunteer</h3>
+<input type="text" id="volName" placeholder="Your Name">
+<input type="text" id="volSkill" placeholder="What can you teach?">
+<button onclick="volunteer()">Join As Volunteer</button>
+<p id="volResult"></p>
+</div>
+<div>
+<h3>Donate To Empower A Youth</h3>
+<select id="donateAmount"><option>5,000 Naira</option><option>10,000 Naira</option><option>20,000 Naira</option><option>50,000 Naira</option></select>
+<button class="secondary" onclick="donate()">Donate Now</button>
+<p id="donateResult"></p>
+</div>
+</div>
+</div>
+
+<div class="box" id="partnership">
+<h2>Partner With SafeBiz</h2>
+<p>Do you want to partner with SafeBiz? We work with companies, schools, churches, markets, NGOs, and communities to protect people from scams and help youths start businesses.</p>
+<div class="grid">
+<div>
+<h3>Why Partner With Us?</h3>
+<ul>
+<li>Help protect your customers and community from scams</li>
+<li>Sponsor startup capital for youths</li>
+<li>Sponsor our school and market lectures</li>
+<li>Show your brand as a trusted and safe business</li>
+</ul>
+<p><b>Partnership Types:</b><br>Company Sponsor<br>School / Community Partner<br>Training Partner<br>Donation Partner</p>
+</div>
+<div>
+<h3>Apply For Partnership</h3>
+<input type="text" id="partnerName" placeholder="Your Full Name">
+<input type="text" id="partnerOrg" placeholder="Company / School / Organization Name">
+<input type="text" id="partnerPhone" placeholder="Phone Number">
+<input type="text" id="partnerEmail" placeholder="Email Address">
+<select id="partnerType">
+<option value="Company Sponsor">Company Sponsor</option>
+<option value="School Partner">School Partner</option>
+<option value="Community Partner">Community Partner</option>
+<option value="Training Partner">Training Partner</option>
+<option value="Donation Partner">Donation Partner</option>
+</select>
+<textarea id="partnerMessage" placeholder="How do you want to partner with SafeBiz? e.g. We want to sponsor 10 youths"></textarea>
+<button onclick="applyPartnership()">Apply For Partnership</button>
+<p id="partnerResult"></p>
+</div>
+</div>
+</div>
+
+<div class="box">
+<h2>Frequently Asked Questions</h2>
+<div class="faq"><b>Is SafeBiz free?</b><br>Yes. Our scam checker, reports, and lectures are free for everyone.</div>
+<div class="faq"><b>How do I know if a message is a scam?</b><br>Paste it in our checker. If it asks for OTP, BVN, or money, do not trust it.</div>
+<div class="faq"><b>How do I get startup help?</b><br>Fill the Apply For Startup Help form above. Our team will call you.</div>
+</div>
+
+<div class="box">
+<h2>For More Enquiries</h2>
+<p>If you are confused about a message, or you need business advice, call us or chat with us on WhatsApp.</p>
+<p>Head Office: +234 800 111 0001<br>Bookings Office: +234 800 222 0002<br>Support Office: +234 800 333 0003</p>
+<button onclick="showContact()">Call Office Now</button>
+<p id="contactResult"></p>
+</div>
+
+<div class="box" id="bookingBox">
+<h2>To Book A Seat For Our Physical Lecture</h2>
+<p><b>Topic:</b> How To Do Business Without Being Scammed</p>
+<p><b>Price:</b> Regular - FREE | Common - 2,000 Naira | VIP - 5,000 Naira | Private Lounge - 10,000 Naira</p>
+<input type="text" id="fullName" placeholder="Full Name">
+<input type="text" id="address" placeholder="Address">
+<input type="text" id="phone" placeholder="Phone Number">
+<input type="text" id="email" placeholder="Email">
+<input type="number" id="seats" placeholder="Number of Seats">
+<p>Choose Seat Type:</p>
+<select id="seatType" onchange="updatePrice()">
+<option value="Regular">Regular - FREE</option>
+<option value="VIP">VIP - 5,000 Naira</option>
+<option value="Private Lounge">Private Lounge - 10,000 Naira</option>
+<option value="Common">Common - 2,000 Naira</option>
+</select>
+<p id="priceDisplay"><b>Total to Pay: FREE</b></p>
+<p>Choose Payment Method:</p>
+<select id="payMethod">
+<option value="Bank Transfer">Bank Transfer</option>
+<option value="Paystack">Paystack / Card</option>
+<option value="Pay On Arrival">Pay On Arrival</option>
+</select>
+<button onclick="confirmBooking()">Confirm Booking</button>
+<button class="secondary" onclick="payNow()" style="margin-top:10px">Pay Now</button>
+<p id="bookingResult"></p>
+<p id="payResult"></p>
+<div id="bankDetails" style="display:none;background:#F2F4F7;padding:15px;border-radius:8px;margin-top:10px">
+<b>Pay To SafeBiz Foundation:</b><br>
+Bank: GTBank<br>
+Account Number: 0123456789<br>
+Account Name: SafeBiz Foundation<br>
+Use your name as narration.
+</div>
+</div>
+
+<div class="box">
+<h3>Follow Us</h3>
+<div class="social">
+<a class="whatsapp" href="https://wa.me/2348001110001">W</a>
+<a class="facebook" href="https://facebook.com/safebiz">f</a>
+<a class="instagram" href="https://instagram.com/safebiz">IG</a>
+<a class="twitter" href="https://x.com/safebiz">X</a>
+</div>
+<p style="text-align:center">WhatsApp | Facebook | Instagram | Twitter</p>
+</div>
+
+</div>
+
+<footer><p>Created by Divine David | CEO OF DECKERS TECH HUB | SafeBiz Foundation 2026</p></footer>
+<script src="nav.js"></script>
+<script src="index.js"></script>
+</body>
+</html>

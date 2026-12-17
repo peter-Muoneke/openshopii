@@ -1,0 +1,11 @@
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f4f6f8}
+header{background:#c62828;color:white;padding:20px;text-align:center}
+nav{background:#ff7a00;padding:12px;text-align:center}
+nav a{color:white;text-decoration:none;margin:0 10px;font-weight:bold}
+.container{max-width:800px;margin:20px auto;background:white;padding:20px;border-radius:12px}
+input,textarea,select{width:100%;padding:12px;margin:8px 0;border-radius:8px;border:1px solid #ccc}
+button{background:#c62828;color:white;border:none;padding:14px;border-radius:8px;font-weight:bold;width:100%}
+.btn{display:inline-block;background:#0a2540;color:white;padding:12px 20px;border-radius:8px;text-decoration:none;margin-top:10px}
+footer{background:#0a2540;color:white;text-align:center;padding:15px;margin-top:20px}
+</style>

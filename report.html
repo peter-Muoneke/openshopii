@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Scam - SafeBiz Foundation</title>
+    <link rel="stylesheet" href="report.css">
+    <link rel="stylesheet" href="nav.css">
+</head>
+
+<body>
+    <nav class="topnav">
+        <div class="nav-top">
+            <b>SafeBiz Foundation</b>
+            <button type="button" class="menu-btn" onclick="toggleMenu()" aria-expanded="false" aria-controls="navLinks">☰</button>
+        </div>
+        <div id="navLinks" class="nav-links">
+            <a href="index.html" onclick="toggleMenu()">Home</a>
+            <a href="about.html" onclick="toggleMenu()">About Us</a>
+            <a href="services.html" onclick="toggleMenu()">Services</a>
+            <a href="tools.html" onclick="toggleMenu()">Tools</a>
+            <a href="report.html" onclick="toggleMenu()">Report Scam</a>
+            <a href="contact.html" onclick="toggleMenu()">Contact</a>
+            <button onclick="togglePidgin()" style="padding:8px 12px;font-size:13px;background:#FFC107;color:#000;border:none;border-radius:6px;cursor:pointer;margin:8px">Pidgin / English</button>
+        </div>
+    </nav>
+    <header>
+        <h1>Report A Scam</h1>
+        <p>Help protect others</p>
+    </header>
+    <div class="container">
+        <h2>Why Reporting Matters</h2>
+        <p>Many people feel shame after they are scammed, so they keep quiet. But keeping quiet helps the scammer, because they will go and scam the next person with the same trick. When you report, you break that cycle. Your report helps us warn others,
+            helps us track new scam patterns, and helps us teach people in our lectures using real examples. One report can save ten people from losing their money.</p>
+        <p>Reporting is also the first step to healing. You are not alone. Thousands of Nigerians have been scammed, from students to business owners. By speaking up, you are showing courage and helping your community. We will not judge you. We will listen,
+            we will keep your details safe, and we will use your story to protect others.</p>
+
+        <h2>What To Include In Your Report</h2>
+        <p>Try to give us as much detail as you can. Tell us the scammer's name or username, the platform they used (WhatsApp, Instagram, Telegram, etc.), and what they promised you. Tell us how they contacted you, what they asked you to do, and if you sent
+            any money. If you have screenshots, keep them safe, they can help if you want to report to the police or your bank.</p>
+        <p>If you lost money, act fast. Contact your bank immediately and ask them to block the transaction if possible. Then fill the form below to report to SafeBiz. We will review your report and use it to warn our community. If you are feeling stressed,
+            talk to someone you trust. Losing money is painful, but you can recover and learn from it.</p>
+
+        <p>Fill this form. Your report will help us warn others.</p>
+        <form onsubmit="alert('Thank you! Your report has been received. We will review it.'); return false;">
+            <label>Scammer Name / Username</label>
+            <input type="text" placeholder="e.g. @fake_crypto_king" required>
+            <label>Platform</label>
+            <select><option>WhatsApp</option><option>Instagram</option><option>Facebook</option><option>Telegram</option><option>Other</option></select>
+            <label>What happened?</label>
+            <textarea placeholder="Tell us what they did..." required></textarea>
+            <label>Amount Lost (if any)</label>
+            <input type="text" placeholder="e.g. ₦50,000 or 0">
+            <button type="submit">SUBMIT REPORT</button>
+        </form>
+        <a href="index.html" class="btn">← Back to Home</a>
+    </div>
+    <footer>© 2026 SafeBiz Foundation</footer>
+    <script src="nav.js"></script>
+</body>
+
+</html>
